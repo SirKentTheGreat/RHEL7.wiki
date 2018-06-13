@@ -77,7 +77,7 @@ Variable files—files whose content is expected to continually change during no
 # /var/run
  Run-time variable data. This directory contains system information data describing the system since it was booted.[10]
 
-# In FHS 3.0, /var/run is replaced by /run; a system should either continue to provide a /var/run directory, or provide a symbolic link from /var/run to /run, for backwards compatibility.[11]
+In FHS 3.0, /var/run is replaced by /run; a system should either continue to provide a /var/run directory, or provide a symbolic link from /var/run to /run, for backwards compatibility.[11]
 
 # /var/spool
  Spool for tasks waiting to be processed, e.g., print queues and outgoing mail queue. 
