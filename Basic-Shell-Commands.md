@@ -30,3 +30,7 @@
 ### remove file
 # mkdir
 ### will create a directory with default permission 
+#man
+### opens manual for nearly everything executable (man passwd)
+# info or pinfo
+### used to read info documentation (similar to man)- some commands and utilities have both man and info/pinfo
