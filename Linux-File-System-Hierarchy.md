@@ -85,3 +85,10 @@ In FHS 3.0, /var/run is replaced by /run; a system should either continue to pro
  Deprecated location for users' mailboxes.[12] 
 # /var/tmp
  Temporary files to be preserved between reboots. 
+
+# RHEL 7 Identical content directories
+
+### {/bin and /usr/bin} 
+### {/sbin and /usr/sbin} 
+### {/lib and /usr/lib} 
+### {/lib64 and /usr/lib64}
